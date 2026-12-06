@@ -1,0 +1,59 @@
+{
+ "cards": [
+  {
+   "body": "Bitcoin fell to about $44,340 on Sunday, down more than 25% in five days, as crypto tracked a sharp sell-off in risk assets.",
+   "headline": "Bitcoin slides below $45,000",
+   "kicker": "CRYPTO",
+   "scene": "coin",
+   "source": "CoinDesk — 6 December 2026"
+  },
+  {
+   "body": "Gambians have voted in a presidential election; results are awaited as President Adama Barrow seeks a third term.",
+   "headline": "Gambia counts votes as Barrow seeks third term",
+   "kicker": "AFRICA",
+   "scene": "ballot",
+   "source": "Reuters / BBC — 6 December 2026"
+  },
+  {
+   "body": "Isack Hadjar took a maiden pole for today's Abu Dhabi Grand Prix, the season finale, ahead of Max Verstappen.",
+   "headline": "Hadjar on pole for Abu Dhabi season finale",
+   "kicker": "SPORT",
+   "scene": "flag",
+   "source": "BBC Sport — 6 December 2026"
+  }
+ ],
+ "date_line": "MONDAY, 7 DECEMBER 2026",
+ "draft": true,
+ "draft_note": "DRAFT PREVIEW — stories below were first reported Sunday 6 December 2026 and are placeholders. The final edition replaces them with stories first reported Monday 7 December 2026 (UTC). DO NOT SUBMIT THIS DRAFT.",
+ "footer": "Every story names its source and the date it was first reported. Older stories appear only as clearly labelled background.",
+ "lead": {
+  "body": "The Israeli military said an overnight strike on Gaza killed the head of Hamas's armed wing. Prime Minister Benjamin Netanyahu confirmed the killing, calling the commander a central figure in rebuilding the group's forces.",
+  "headline": "Israel says Hamas military chief killed in overnight Gaza strike",
+  "kicker": "MIDDLE EAST",
+  "scene": "skyline",
+  "source": "Reuters / BBC — 6 December 2026"
+ },
+ "paper": "THE MONDAY WORLD",
+ "rail": [
+  {
+   "body": "Senator Chuck Schumer, the Senate's top Democrat, will not seek another term in 2028, ending almost 50 years in Congress.",
+   "headline": "Schumer will retire in 2028",
+   "kicker": "UNITED STATES",
+   "scene": "capitol",
+   "source": "The New York Times — 6 December 2026"
+  },
+  {
+   "body": "Reports say the Bank of Japan will lift its policy rate again in December — a third rise this year, the first such run in 37 years.",
+   "headline": "Bank of Japan set for third rate rise of the year",
+   "kicker": "MARKETS",
+   "scene": "chart",
+   "source": "Reuters — 6 December 2026"
+  }
+ ],
+ "ticker": [
+  "Eisenkot's midnight deadline",
+  "Five tankers ablaze near Hormuz",
+  "Papua toll rises to 62",
+  "Australia's under-16 social ban"
+ ]
+}
